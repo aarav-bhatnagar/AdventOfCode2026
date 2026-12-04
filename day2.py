@@ -1,6 +1,6 @@
 from collections import Counter
 
-with open("AdventOfCode/day2input.txt", "r") as file:
+with open("day2input.txt", "r") as file:
     waypoints = file.readline()
     total = 0
     current = 'r'
@@ -16,7 +16,7 @@ with open("AdventOfCode/day2input.txt", "r") as file:
     print(total)
 
 """
-with open("AdventOfCode/day2input.txt", "r") as file:
+with open("day2input.txt", "r") as file:
     waypoints = file.readline()
     expected_items = ['r', 'o', 'y', 'g', 'b', 'v']
     counts = Counter({item: 0 for item in expected_items})

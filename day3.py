@@ -1,5 +1,5 @@
 """
-with open("AdventOfCode/day3input.txt", "r") as file:
+with open("day3input.txt", "r") as file:
     lines = file.read().splitlines()
     width = len(lines[0])
     height = len(lines)
@@ -21,7 +21,7 @@ with open("AdventOfCode/day3input.txt", "r") as file:
 print(total)
 """
 
-with open("AdventOfCode/day3input.txt", "r") as file:
+with open("day3input.txt", "r") as file:
     lines = file.read().splitlines()
 
     width = len(lines[0])
